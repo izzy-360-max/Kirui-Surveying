@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KIRUI SURVEYING AGENCY | Precision & Trust</title>
+
+<!-- Google Search Console Verification -->
+<meta name="google-site-verification: google18987ca4b4851448.html">
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="KIRUI SURVEYING AGENCY – Professional land, construction, and topographical surveying services in Kenya. Contact us for accurate surveying solutions.">
+<meta name="keywords" content="Surveying, Land Survey, Construction Survey, Topographical Mapping, Kenya Surveyors">
+<meta name="author" content="KIRUI SURVEYING AGENCY">
+
+<!-- Social Media / Open Graph -->
+<meta property="og:title" content="KIRUI SURVEYING AGENCY | Precision & Trust">
+<meta property="og:description" content="Professional land, construction, and topographical surveying services in Kenya.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1593102491110-9b40a99e82cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400">
+<meta property="og:url" content="https://yourusername.github.io/kirui-surveying/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+:root{
+  --primary:#6366f1;
+  --secondary:#22d3ee;
+  --accent:#f43f5e;
+  --dark:#0f172a;
+  --light:#f8fafc;
+}
+*{box-sizing:border-box;scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Poppins", sans-serif;
+  background:linear-gradient(120deg,#eef2ff,#ecfeff);
+  color:var(--dark);
+  transition:0.4s;
+  overflow-x:hidden;
+}
+body.dark{
+  background:linear-gradient(120deg,#020617,#020617);
+  color:#e5e7eb;
+}
+/* HEADER */
+header{position:sticky;top:0;z-index:999;backdrop-filter:blur(12px);background:rgba(255,255,255,0.6);border-bottom:1px solid rgba(0,0,0,0.05);}
+body.dark header{background:rgba(2,6,23,0.7);}
+nav{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:15px 20px;}
+nav h2{margin:0;font-weight:700;}
+nav a{text-decoration:none;margin:0 10px;font-weight:500;color:inherit;}
+nav a:hover{text-decoration:underline;}
+.toggle{cursor:pointer;font-size:20px;}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:120px 20px;text-align:center;}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(80px);animation:float 12s infinite alternate ease-in-out;}
+.hero::before{width:400px;height:400px;background:linear-gradient(135deg,var(--primary),var(--secondary));top:-150px;left:-150px;}
+.hero::after{width:350px;height:350px;background:linear-gradient(135deg,var(--accent),var(--primary));bottom:-120px;right:-120px;}
+@keyframes float{0%{transform:translateY(0px);}100%{transform:translateY(40px);}}
+.hero h1{font-size:3rem;margin-bottom:10px;}
+.hero p{font-size:1.2rem;opacity:0.9;}
+.btn{display:inline-block;margin-top:25px;padding:14px 32px;border-radius:30px;background:linear-gradient(135deg,var(--primary),var(--secondary));color:white;text-decoration:none;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,0.15);transition:0.3s;}
+.btn:hover{transform:translateY(-3px);}
+
+/* SECTIONS */
+section{max-width:1200px;margin:auto;padding:80px 20px;}
+h2{text-align:center;font-size:2.2rem;margin-bottom:50px;}
+
+/* CARDS */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;}
+.card{background:rgba(255,255,255,0.7);backdrop-filter:blur(15px);border-radius:24px;padding:25px;text-align:center;box-shadow:0 20px 40px rgba(0,0,0,0.08);transform:translateY(40px);opacity:0;transition:0.6s;cursor:pointer;}
+body.dark .card{background:rgba(2,6,23,0.8);}
+.card.show{transform:translateY(0);opacity:1;}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:18px;margin-bottom:15px;transition:transform 0.4s;}
+.card:hover img{transform:scale(1.05);}
+.card h3{margin:10px 0;}
+.card p{opacity:0.9;}
+
+/* TESTIMONIAL */
+.testimonial{text-align:center;font-style:italic;max-width:700px;margin:auto;opacity:0;transform:translateY(20px);transition:0.6s;}
+.testimonial.show{opacity:1;transform:translateY(0);}
+
+/* CONTACT */
+form{max-width:600px;margin:auto;display:grid;gap:15px;}
+input,textarea{padding:14px;border-radius:12px;border:none;font-size:1rem;}
+
+/* FOOTER */
+footer{padding:30px;text-align:center;opacity:0.8;}
+
+/* FLOATING BUTTONS */
+.fab{position:fixed;bottom:20px;right:20px;display:flex;flex-direction:column;gap:12px;z-index:9999;}
+.fab a{width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:24px;text-decoration:none;animation:bounce 2s infinite;}
+.whatsapp{background:#25D366;}
+.call{background:#2563eb;}
+.email{background:#f43f5e;}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+
+/* LIGHTBOX */
+#lightbox{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);display:none;justify-content:center;align-items:center;z-index:10000;}
+#lightbox img{max-width:90%;max-height:90%;border-radius:15px;}
+#lightbox span{position:absolute;top:30px;right:30px;font-size:40px;color:white;cursor:pointer;}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+  <h2>KIRUI SURVEYING AGENCY</h2>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <span class="toggle" onclick="toggleDark()">🌙</span>
+  </div>
+</nav>
+</header>
+
+<div class="hero">
+  <h1>Surveying with Precision & Style</h1>
+  <p>Modern land & construction surveying you can trust</p>
+  <a href="#contact" class="btn">Request a Quote</a>
+</div>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="grid">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1593102491110-9b40a99e82cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Land Surveying">
+    <h3>Land Surveying</h3>
+    <p>Accurate land measurements & ownership clarity.</p>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1602193866113-61a4fa9c8423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Construction Survey">
+    <h3>Construction</h3>
+    <p>Precise layout & project control for construction sites.</p>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1611597722511-8fc623f6a840?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Topographical Mapping">
+    <h3>Topographical</h3>
+    <p>Detailed terrain mapping for development projects.</p>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1573140247632-f8fd74997d33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Boundary Survey">
+    <h3>Boundary</h3>
+    <p>Clear and lawful boundary identification.</p>
+  </div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Our Work in Action</h2>
+<div class="grid">
+  <div class="card"><img src="https://images.unsplash.com/photo-1581090700220-d2e0c1c2c88f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Survey Equipment"></div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1563104837-129b4c25a1cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Drone Survey"></div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1602193866113-61a4fa9c8423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Construction Survey"></div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1611597722511-8fc623f6a840?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Topographical Mapping"></div>
+</div>
+</section>
+
+<section id="about">
+<h2>What Clients Say</h2>
+<div class="testimonial" id="testimonial">
+“Professional, accurate, and timely service.”
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<form onsubmit="sendMessage(event)">
+  <input placeholder="Your Name" required>
+  <input type="email" placeholder="Email" required>
+  <textarea rows="4" placeholder="Message" required></textarea>
+  <button class="btn">Send Message</button>
+</form>
+<p style="text-align:center;margin-top:15px;">📞 0721883632 / 0784424105 | 📧 kiruirobert33@yahoo.com</p>
+</section>
+
+<footer>
+&copy; 2026 KIRUI SURVEYING AGENCY • Designed with premium style ✨
+</footer>
+
+<div class="fab">
+<a class="whatsapp" href="https://wa.me/254721883632" target="_blank">💬</a>
+<a class="call" href="tel:+254721883632">📞</a>
+<a class="email" href="mailto:kiruirobert33@yahoo.com">✉️</a>
+</div>
+
+<div id="lightbox"><span onclick="closeLightbox()">×</span><img src=""></div>
+
+<script>
+// Reveal cards
+const cards=document.querySelectorAll(".card");
+const reveal=()=>{cards.forEach(c=>{const top=c.getBoundingClientRect().top;if(top<window.innerHeight-100)c.classList.add("show");});};
+window.addEventListener("scroll",reveal);
+reveal();
+
+// Dark mode
+function toggleDark(){document.body.classList.toggle("dark");}
+
+// Testimonials
+const texts=["Professional, accurate, and timely service.","Highly reliable surveyors with great attention to detail.","Excellent communication and modern approach."];
+let i=0;
+setInterval(()=>{document.getElementById("testimonial").textContent=texts[i++%texts.length];document.getElementById("testimonial").classList.add('show');},4000);
+
+// Contact form
+function sendMessage(e){e.preventDefault();alert("Message sent successfully!");}
+
+// LIGHTBOX
+const lightbox=document.getElementById('lightbox');
+const lightboxImg=lightbox.querySelector('img');
+document.querySelectorAll('#gallery .card img, #services .card img').forEach(img=>{
+  img.addEventListener('click',()=>{
+    lightbox.style.display='flex';
+    lightboxImg.src=img.src;
+  });
+});
+function closeLightbox(){lightbox.style.display='none';}
+</script>
+
+</body>
+</html>
